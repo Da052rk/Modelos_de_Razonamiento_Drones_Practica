@@ -3,7 +3,7 @@
 Se trata de medir el rendimiento de CP-SAT, el solver de restricciones de Google OR-Tools, en la
 planificacion de rutas de drones para el reparto de paquetes en una ciudad. El problema se
 representa como un grafo (deposito y clientes) y se modela con variables y restricciones.
-Se han creado 4 niveles y en cada uno se anaden mas restricciones, para ver como cambia el
+Se han creado 4 niveles y en cada uno se añaden mas restricciones, para ver como cambia el
 tiempo de resolucion al crecer el numero de clientes y el numero de restricciones.
 
 | Nivel | Que se anade |
@@ -29,7 +29,7 @@ pip install ortools matplotlib pandas
   siempre se genera el mismo caso.
 - **`modelo.py`**: crea el modelo de CP-SAT del nivel elegido (variables, restricciones y objetivo),
   lo resuelve y devuelve las rutas de cada dron y las metricas (tiempo, ramas, conflictos,
-  tamano del modelo...). Tambien comprueba que la solucion cumple las restricciones.
+  tamaño del modelo...). Tambien comprueba que la solucion cumple las restricciones.
 - **`metricas.py`**: a diferencia de `modelo.py`, que resuelve un solo caso, genera muchas pruebas:
   todos los niveles con distintos numeros de clientes (de 5 a 30) y varias semillas.
   Guarda los resultados en un csv.
@@ -41,7 +41,7 @@ pip install ortools matplotlib pandas
 
 ```
 python modelo.py --nivel 3 --clientes 10 --dibujar   # resuelve un caso y dibuja las rutas
-python metricas.py                                   # pruebas de todos los niveles (unos 20 min)
-python ajuste.py                                     # experimento de la bateria (unos 5 min)
+python metricas.py                                   # pruebas de todos los niveles (puede tardar varios minutos)
+python ajuste.py                                     # experimento de la bateria (puede tardar varios minutos)
 python graficas.py                                   # genera las figuras
 ```
