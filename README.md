@@ -1,7 +1,5 @@
 # Planificacion de rutas de drones con CP-SAT
 
-Proyecto de Modelos de Razonamiento (Master en IA, UPM).
-
 Se trata de medir el rendimiento de CP-SAT, el solver de restricciones de Google OR-Tools, en la
 planificacion de rutas de drones para el reparto de paquetes en una ciudad. El problema se
 representa como un grafo (deposito y clientes) y se modela con variables y restricciones.
